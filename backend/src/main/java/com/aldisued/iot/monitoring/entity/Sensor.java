@@ -13,8 +13,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 import java.util.UUID;
-import jakarta.persistence.EnumType;
-import jakarta.persistence.Enumerated;
 
 @Table(name = "sensors")
 @Entity

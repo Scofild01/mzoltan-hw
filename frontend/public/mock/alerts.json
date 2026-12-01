@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "sensorId": "1",
+    "message": "Temperature above threshold",
+    "timestamp": "2026-11-25T14:20:00"
+  },
+  {
+    "id": 2,
+    "sensorId": "2",
+    "message": "Humidity below threshold",
+    "timestamp": "2026-11-25T14:35:00"
+  }
+]

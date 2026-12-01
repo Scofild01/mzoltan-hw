@@ -1,0 +1,187 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #172337;
+  background: #f3f6fa;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: #14568a;
+}
+
+:focus-visible {
+  outline: 3px solid #317bb5;
+  outline-offset: 3px;
+}
+
+.site-header {
+  background: #122844;
+}
+
+.navigation,
+.page {
+  width: min(calc(100% - 2rem), 64rem);
+  margin-inline: auto;
+}
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-block: 0.75rem;
+}
+
+.navigation a {
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.4rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.navigation a:hover,
+.navigation a[aria-current="page"] {
+  background: #28496d;
+}
+
+.page {
+  padding-block: clamp(1.25rem, 4vw, 3rem);
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.75rem, 5vw, 2.75rem);
+}
+
+.muted {
+  color: #4d5e75;
+}
+
+.notice {
+  margin-block: 1rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ccd7e4;
+  border-radius: 0.5rem;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+
+.notice--error {
+  border-color: #d39b9b;
+  background: #fff0f0;
+  color: #802424;
+}
+
+.notice--success {
+  border-color: #9ac9a8;
+  background: #edf8ef;
+  color: #205c33;
+}
+
+.table-wrap {
+  margin-top: 1rem;
+  overflow-x: auto;
+  border: 1px solid #ccd7e4;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+table {
+  width: 100%;
+  min-width: 24rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.8rem 1rem;
+  overflow-wrap: anywhere;
+}
+
+th {
+  background: #e7eef7;
+}
+
+tbody tr + tr {
+  border-top: 1px solid #dce4ee;
+}
+
+.reading-form {
+  width: 100%;
+  max-width: 35rem;
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #ccd7e4;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.reading-form fieldset {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.reading-form label {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+input,
+select,
+button {
+  min-height: 2.75rem;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+
+input,
+select {
+  width: 100%;
+  min-width: 0;
+  padding-inline: 0.6rem;
+  border: 1px solid #8ca1b9;
+  background: #fff;
+  color: inherit;
+}
+
+button {
+  justify-self: start;
+  padding-inline: 1rem;
+  border: 0;
+  background: #14568a;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+@media (max-width: 30rem) {
+  .navigation a {
+    padding-inline: 0.5rem;
+  }
+
+  th,
+  td {
+    padding: 0.6rem;
+  }
+
+  .reading-form button {
+    width: 100%;
+  }
+}
