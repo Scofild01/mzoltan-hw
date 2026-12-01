@@ -36,5 +36,12 @@ The ID must be a UUID for a sensor that exists in the running backend.
 The form sends the timestamp as a local date-time, matching the backend's
 `LocalDateTime` field.
 
-When the full `GET /alerts` endpoint is available, add
-`VITE_USE_LIVE_ALERTS=true` to `frontend/.env.local` and restart Vite.
+HINT for the backend data creation:
+In PowerShell run this
+$sensor = Invoke-RestMethod `
+  -Method Post `
+-Uri 'http://localhost:8080/sensors' `
+  -ContentType 'application/json' `
+-Body '{"name":"Frontend test sensor","type":"TEMPERATURE"}'
+
+$sensor | Select-Object id, name, type | ConvertTo-Json

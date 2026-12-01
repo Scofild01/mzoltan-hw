@@ -1,7 +1,5 @@
 import { request, requestList } from './client.js'
 
-export const useLiveAlerts = import.meta.env.VITE_USE_LIVE_ALERTS === 'true'
-
 export function fetchSensors() {
     return requestList('/mock/sensors.json')
 }

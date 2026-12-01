@@ -1,7 +1,6 @@
 import {
     fetchAlerts,
     fetchSensors,
-    useLiveAlerts,
 } from './api/monitoringApi.js'
 import DataState from './components/DataState.jsx'
 import { useQuery } from './hooks/useQuery.js'
@@ -23,7 +22,6 @@ export default function AlertsPage() {
     return (
         <main className="page">
             <h1>Alerts</h1>
-            {!useLiveAlerts && <p className="muted">Showing sample alert data.</p>}
 
             <DataState
                 data={alerts}
